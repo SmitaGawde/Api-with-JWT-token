@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\service\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\service\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\migrations\\20251115144441_initialmigrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\migrations\\20251115144441_initialmigrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|f:\\interview practice\\latest interview questions and mini projects\\dot net core projects\\web api with jwt token and angular\\web api project\\employeeapi\\employeeapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD6124-8153-4826-A535-E384127161A8}|EmployeeApi\\EmployeeApi.csproj|solutionrelative:employeeapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Controllers\\EmployeeController.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeApi\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:23:31.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Service\\TokenService.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Service\\TokenService.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Service\\TokenService.cs",
+              "RelativeToolTip": "EmployeeApi\\Service\\TokenService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:59:39.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Service\\ITokenService.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Service\\ITokenService.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Service\\ITokenService.cs",
+              "RelativeToolTip": "EmployeeApi\\Service\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:59:26.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Program.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Program.cs",
+              "RelativeToolTip": "EmployeeApi\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:52:39.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "EmployeeApi\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:45:31.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Data\\AppDbContext.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeeApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:45:57.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Models\\User.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Models\\User.cs",
+              "RelativeToolTip": "EmployeeApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:02:11.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwC0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:51:48.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251115144441_initialMigrate.cs",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Migrations\\20251115144441_initialMigrate.cs",
+              "RelativeDocumentMoniker": "EmployeeApi\\Migrations\\20251115144441_initialMigrate.cs",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\Migrations\\20251115144441_initialMigrate.cs",
+              "RelativeToolTip": "EmployeeApi\\Migrations\\20251115144441_initialMigrate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:44:41.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeApi\\appsettings.json",
+              "ToolTip": "F:\\Interview Practice\\latest Interview questions and mini projects\\Dot Net Core Projects\\Web Api with Jwt token and angular\\Web Api project\\EmployeeApi\\EmployeeApi\\appsettings.json",
+              "RelativeToolTip": "EmployeeApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-15T15:10:44.928Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
